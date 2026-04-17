@@ -1,0 +1,8 @@
+numpy
+pandas
+pymupdf
+pytesseract
+pillow
+requests
+beautifulsoup4
+ipython
